@@ -47,12 +47,12 @@ Total: **10,561** lines of code across **18** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 1 | 12 | 0 | 0 | 0 | 12 |
-| last60d | 2026-10-13 | 1 | 12 | 0 | 1 | 0 | 12 |
-| 90d | 2026-09-13 | 1 | 12 | 0 | 1 | 0 | 12 |
-| last180d | 2026-06-15 | 7 | 45 | 0 | 9 | 0 | 47 |
-| 360d | 2025-12-17 | 7 | 45 | 0 | 9 | 0 | 47 |
-| last720d | 2024-12-22 | 7 | 45 | 0 | 9 | 0 | 47 |
+| 30d | 2026-11-13 | 1 | 12 | 0 | 0 | 0 | 12 |
+| last60d | 2026-10-14 | 1 | 12 | 0 | 1 | 0 | 12 |
+| 90d | 2026-09-14 | 1 | 12 | 0 | 1 | 0 | 12 |
+| last180d | 2026-06-16 | 7 | 45 | 0 | 9 | 0 | 47 |
+| 360d | 2025-12-18 | 7 | 45 | 0 | 9 | 0 | 47 |
+| last720d | 2024-12-23 | 7 | 45 | 0 | 9 | 0 | 47 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for dnsglobe lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:43:35Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:11:54Z._
