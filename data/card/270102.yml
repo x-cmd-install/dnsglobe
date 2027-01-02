@@ -1,0 +1,121 @@
+about:
+  description: "Global DNS propagation checker TUI — watch a DNS record propagate across 34 public resolvers worldwide, on a world map in your terminal"
+  license: MIT
+  homepage: 
+  head: dad2d44
+  archived: false
+  latestVersion: "v0.6.0"
+  latestRelease: "v0.6.0"
+  latestPrerelease: ""
+  collectedAt: 2027-01-02T07:29:12Z
+timeline:
+  created: 2026-07-05
+  lastCommit: 2026-12-31
+  lastVersion: 2026-12-31
+  lastRelease: 2026-12-31
+  lastPrerelease: 
+popularity:
+  star: 1738
+  watcher: 8
+  fork: 75
+  release: 8
+  contributor: 7
+  pullRequest: 53
+  issue: 9
+language:
+  Rust: 385615
+  Nix: 1753
+totalBytes: 387368
+recent:
+  last30d:
+    since: 2026-12-03
+    release: 1
+    mergedPR: 2
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 2
+  last60d:
+    since: 2026-11-03
+    release: 2
+    mergedPR: 14
+    openPR: 0
+    closedIssue: 0
+    openIssue: 0
+    commit: 14
+  last90d:
+    since: 2026-10-04
+    release: 2
+    mergedPR: 14
+    openPR: 0
+    closedIssue: 1
+    openIssue: 0
+    commit: 14
+  last180d:
+    since: 2026-07-06
+    release: 7
+    mergedPR: 29
+    openPR: 0
+    closedIssue: 6
+    openIssue: 0
+    commit: 28
+  last360d:
+    since: 2026-01-07
+    release: 8
+    mergedPR: 47
+    openPR: 0
+    closedIssue: 9
+    openIssue: 0
+    commit: 49
+  last720d:
+    since: 2025-01-12
+    release: 8
+    mergedPR: 47
+    openPR: 0
+    closedIssue: 9
+    openIssue: 0
+    commit: 49
+total:
+  release: 8
+  mergedPR: 47
+  openPR: 0
+  closedIssue: 9
+  openIssue: 0
+  commit: 49
+---
+path: /home/runner/.x-repo/github.com/514-labs/dnsglobe
+collectedAt: 2027-01-02T07:29:12Z
+loc:
+  Rust:
+    code: 10586
+    comments: 375
+    blanks: 456
+    files: 10
+  Nix:
+    code: 49
+    comments: 1
+    blanks: 4
+    files: 1
+  Toml:
+    code: 41
+    comments: 13
+    blanks: 4
+    files: 2
+  Json:
+    code: 22
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 479
+    blanks: 99
+    files: 4
+total:
+  code: 10730
+  comments: 1498
+  blanks: 586
+  files: 18
+---
+
+---
